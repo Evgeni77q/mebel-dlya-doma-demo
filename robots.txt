@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evgeni77q.github.io/mebel-dlya-doma-demo/sitemap.xml

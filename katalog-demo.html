@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог — Мебель для дома (демо)</title>
+    <style>
+      :root {
+        color: #141a17;
+        font-family: Georgia, serif;
+        line-height: 1.5;
+      }
+      body {
+        margin: 0;
+        padding: 2rem 1.25rem 3rem;
+        max-width: 52rem;
+        margin-inline: auto;
+      }
+      h1,
+      h2 {
+        font-family: system-ui, sans-serif;
+        letter-spacing: -0.03em;
+      }
+      h1 {
+        font-size: 1.75rem;
+        margin: 0 0 0.25rem;
+      }
+      .meta {
+        color: #2e3d36;
+        margin-bottom: 2rem;
+        font-size: 0.95rem;
+      }
+      .note {
+        background: #eceee8;
+        border-left: 3px solid #c9956a;
+        padding: 0.85rem 1rem;
+        margin-bottom: 2rem;
+        font-size: 0.92rem;
+      }
+      section {
+        margin-bottom: 2rem;
+        page-break-inside: avoid;
+      }
+      h2 {
+        font-size: 1.15rem;
+        border-bottom: 1px solid rgba(20, 26, 23, 0.14);
+        padding-bottom: 0.35rem;
+      }
+      ul {
+        padding-left: 1.1rem;
+      }
+      .cta {
+        margin-top: 2.5rem;
+        font-family: system-ui, sans-serif;
+        font-weight: 600;
+      }
+      @media print {
+        .note {
+          border: 1px solid #ccc;
+        }
+        .no-print {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p class="no-print note">
+      Демо-каталог для презентации сайта. После согласования с клиентом замените на
+      актуальный прайс, фото и SKU.
+    </p>
+
+    <h1>ООО «Мебель для дома»</h1>
+    <p class="meta">
+      Барнаул · корпусная мебель · коллекции БЕРЁЗА / КЕДР / ГРАНИТ<br />
+      +7 (385) 273-31-01 · +7 (902) 992-20-83
+    </p>
+
+    <section>
+      <h2>Коллекция БЕРЁЗА — светлый дом</h2>
+      <ul>
+        <li>Гостиные и ТВ-зоны</li>
+        <li>Прихожие и шкафы-купе</li>
+        <li>Детские и учебные зоны</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Коллекция КЕДР — тёплый интерьер</h2>
+      <ul>
+        <li>Спальни и гардеробные</li>
+        <li>Встроенные системы хранения</li>
+        <li>Комоды и прикроватные модули</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Коллекция ГРАНИТ — офис и проект</h2>
+      <ul>
+        <li>Офисные комплекты и ресепшн</li>
+        <li>Кабинеты и переговорные</li>
+        <li>Коммерческие объекты под ключ</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Для дилеров и опта</h2>
+      <ul>
+        <li>Коммерческое предложение по запросу</li>
+        <li>Типовые модули + индивидуальный раскрой</li>
+        <li>Срок изготовления: обычно 3–6 недель после согласования проекта</li>
+      </ul>
+    </section>
+
+    <p class="cta">
+      Запросить актуальный прайс: +7 (385) 273-31-01<br />
+      г. Барнаул, ул. Георгия Исакова, д. 266
+    </p>
+
+    <button class="no-print" type="button" onclick="window.print()">
+      Сохранить как PDF (печать)
+    </button>
+  </body>
+</html>
